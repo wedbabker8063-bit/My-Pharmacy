@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نظام الصيدلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💊 نظام إدارة الصيدلية</h1>
+
+<div class="form">
+    <input type="text" id="name" placeholder="اسم الدواء">
+    <input type="number" id="price" placeholder="السعر">
+    <input type="number" id="quantity" placeholder="الكمية">
+    <button onclick="addMedicine()">إضافة</button>
+</div>
+
+<div class="search">
+    <input type="text" id="search" placeholder="بحث عن دواء">
+    <button onclick="searchMedicine()">بحث</button>
+</div>
+
+<h2>📦 قائمة الأدوية</h2>
+<ul id="medicineList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
